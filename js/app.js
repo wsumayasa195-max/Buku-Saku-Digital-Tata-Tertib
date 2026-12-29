@@ -9,6 +9,7 @@
     { id: 'tata-tertib', label: 'Tata Tertib', ic: 'book', roles: SEMUA },
     { id: 'catatan-saya', label: 'Catatan Saya', ic: 'user', roles: ['siswa'] },
     { id: 'catatan', label: 'Catatan Pelanggaran', ic: 'clipboard', roles: STAF },
+    { id: 'rekam', label: 'Rekam Siswa Bermasalah', ic: 'file', roles: STAF },
     { id: 'pengumuman', label: 'Pengumuman', ic: 'megaphone', roles: SEMUA },
     { id: 'kalender', label: 'Kalender Sekolah', ic: 'calendar', roles: SEMUA },
     { id: 'data', label: 'Data Murid & Guru', ic: 'upload', roles: STAF },

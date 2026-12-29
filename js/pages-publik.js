@@ -113,7 +113,7 @@
     return '<div class="row" style="justify-content:space-between;margin-bottom:8px"><span class="pill ok">' + ic('check') + 'Berlaku Aktif</span>' + UI.katPill(p.kategori, kat) + '</div><h3 style="font-size:19px;margin-bottom:12px">Pasal ' + esc(p.nomor) + ': ' + esc(p.judul) + '</h3>'
       + '<div class="card flat" style="background:var(--primary-soft);border-color:#DBE7FF"><div class="eyebrow">' + ic('file') + 'Teks Resmi Pasal</div>' + ayatHtml(p.isi) + '</div>'
       + '<div class="row" style="margin:16px 0 10px;justify-content:space-between"><b style="color:var(--text)">Tahapan Pembinaan &amp; Sanksi Edukatif</b>' + UI.tingkatPill(p.tingkat) + '</div>' + sanksiHtml(p.sanksi)
-      + '<div class="stack" style="gap:10px;margin-top:14px">' + (App.isStaf() ? '<button class="btn btn-p" data-act="pasal.catat" data-id="' + esc(p.id) + '">' + ic('pencil') + 'Catat Pelanggaran Menggunakan Pasal Ini</button>' : '')
+      + '<div class="stack" style="gap:10px;margin-top:14px">' + (App.isStaf() ? '<button class="btn btn-p" data-act="pasal.catat" data-id="' + esc(p.id) + '">' + ic('pencil') + 'Catat Pelanggaran Menggunakan Pasal Ini</button><button class="btn btn-ob" data-act="pasal.rekam" data-id="' + esc(p.id) + '">' + ic('file') + 'Isi Rekam Siswa Bermasalah</button>' : '')
       + '<div class="row"><button class="btn btn-o grow" data-act="pasal.salin" data-no="' + esc(p.nomor) + '">' + ic('link') + 'Salin Tautan</button><button class="btn btn-o grow" data-act="pasal.cetak" data-id="' + esc(p.id) + '">' + ic('print') + 'Petikan PDF</button></div></div>';
   }
   const TT = { data: [], st: { q: '', kat: '', sel: '' }, ctx: null };
@@ -165,6 +165,7 @@
     UI.cetak('Pasal ' + p.nomor, '<h1>Pasal ' + UI.esc(p.nomor) + ' — ' + UI.esc(p.judul) + '</h1><p class="m">' + UI.esc(p.kategori) + ' · ' + UI.esc(App.boot().app.sekolah) + '</p>' + ayatHtml(p.isi) + '<h2>Tahapan Pembinaan &amp; Sanksi</h2>' + (p.sanksi || []).map(function (t) { return '<p><b>Pelanggaran ke-' + t.tahap + ': ' + UI.esc(t.judul) + '</b><br>' + UI.esc(t.uraian) + '</p>'; }).join(''));
   };
   A['pasal.catat'] = function (el) { App.S.preselectPasal = el.getAttribute('data-id'); location.hash = '#catatan'; };
+  A['pasal.rekam'] = function (el) { App.S.rekamPreset = { pasalId: el.getAttribute('data-id') }; location.hash = '#rekam/baru'; };
 
   function formPasal(p) {
     p = p || { nomor: '', kategori: App.boot().kategori[0] || '', judul: '', isi: '', tingkat: 'Ringan', ringkasan: '', ringkasSanksi: '', sanksi: [], tampil: true };
