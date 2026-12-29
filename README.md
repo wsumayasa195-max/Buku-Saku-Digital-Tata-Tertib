@@ -1,6 +1,6 @@
 # Buku Saku Digital Tata Tertib — SMPN 3 Kediri
 
-Aplikasi web (PWA) pengganti buku saku fisik: siswa membaca tata tertib kapan saja dari ponsel, guru/BK mencatat pelanggaran dan konsekuensi yang **disepakati bersama siswa**, lengkap dengan unggah data Excel, kontak/CRM, dan notifikasi WhatsApp/Email.
+Aplikasi web (PWA) pengganti buku saku fisik: siswa membaca tata tertib kapan saja dari ponsel, guru/BK mencatat pelanggaran dan konsekuensi yang **disepakati bersama siswa**, mengisi **Form Rekam Siswa Bermasalah** (A–H, bisa dicetak), lengkap dengan unggah data Excel, kontak/CRM, dan notifikasi WhatsApp/Email.
 
 - **Frontend:** HTML/CSS/JavaScript murni (folder ini) → GitHub Pages
 - **Backend:** Google Apps Script sebagai REST API + Google Sheets sebagai database (berkas `.gs` disalin ke Apps Script, **tidak** ada di folder ini)
@@ -23,6 +23,6 @@ js/config.js        ← ISI GAS_URL DI SINI
 js/api.js           klien REST (GET publik + cache offline, POST bertoken)
 js/ui.js            ikon, modal, toast, utilitas
 js/app.js           router, login, sidebar/topbar
-js/pages-*.js       halaman: publik, catatan, data, kontak, admin
+js/pages-*.js       halaman: publik, catatan, rekam siswa, data, kontak, admin
 icons/              ikon PWA
 ```

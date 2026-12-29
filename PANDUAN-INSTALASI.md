@@ -6,7 +6,7 @@ Panduan ini untuk Anda yang **belum pernah** memakai Git, GitHub, atau Apps Scri
 
 | Bagian | Isinya | Tempatnya | Anda dapat dalam bentuk |
 |---|---|---|---|
-| **Backend** (otak + database) | 6 berkas `.gs` + `appsscript.json` | Google Apps Script (akun Google Anda) | 7 berkas terpisah — **disalin-tempel** |
+| **Backend** (otak + database) | 7 berkas `.gs` + `appsscript.json` | Google Apps Script (akun Google Anda) | 7 berkas terpisah — **disalin-tempel** |
 | **Frontend** (tampilan) | `index.html`, `css/`, `js/`, ikon | GitHub Pages (gratis) | 1 berkas ZIP — **diekstrak** |
 
 Data disimpan di **Google Sheets milik akun Google Anda**. Tidak ada server lain, tidak ada biaya langganan.
@@ -26,13 +26,13 @@ Data disimpan di **Google Sheets milik akun Google Anda**. Tidak ada server lain
 2. Centang **Tampilkan file manifes "appsscript.json" di editor**.
 3. Kembali ke **Editor** (ikon `< >`). Klik berkas `appsscript.json`, **hapus seluruh isinya**, lalu tempel isi berkas `appsscript.json` dari saya. Tekan **Ctrl+S**.
 
-### 1.3 Pasang 6 berkas kode
+### 1.3 Pasang 7 berkas kode
 1. Klik berkas **Code.gs** → ubah namanya (titik tiga → *Rename*) menjadi **Kode**. Hapus isinya, tempel isi **Kode.gs** dari saya.
 2. Klik **+** di sebelah "Files" → **Script**. Beri nama **Konten** → tempel isi **Konten.gs**.
-3. Ulangi untuk **Pelanggaran**, **Notifikasi**, **CRM**, dan **Migrasi** (masing-masing dengan isi berkas `.gs` yang sesuai).
+3. Ulangi untuk **Pelanggaran**, **Rekam**, **Notifikasi**, **CRM**, dan **Migrasi** (masing-masing dengan isi berkas `.gs` yang sesuai).
 4. Tekan **Ctrl+S** (simpan semua).
 
-✅ **Berhasil jika:** di panel kiri ada 6 berkas — `Kode`, `Konten`, `Pelanggaran`, `Notifikasi`, `CRM`, `Migrasi` — plus `appsscript.json`.
+✅ **Berhasil jika:** di panel kiri ada 7 berkas — `Kode`, `Konten`, `Pelanggaran`, `Rekam`, `Notifikasi`, `CRM`, `Migrasi` — plus `appsscript.json`.
 
 ### 1.4 Jalankan setup (membuat database otomatis)
 1. Di bagian atas editor, pilih fungsi **`setupAppEnvironment`** pada menu dropdown, lalu klik **Jalankan** (*Run*).
@@ -157,7 +157,7 @@ git branch -M main
 git remote add origin https://github.com/USERNAME/buku-saku.git
 git push -u origin main
 ```
-Ganti `USERNAME` dengan username GitHub Anda. Perhatikan **titik** setelah `git add`.
+Ganti `USERNAME` dengan **username saja** (bukan seluruh alamat; contoh benar: `wsumayasa195-max`) dan sesuaikan nama repository. Perhatikan **titik** setelah `git add`. Salin dan jalankan **satu baris setiap kali**, jangan tempel dua perintah sekaligus.
 
 Saat diminta **Username**: ketik username GitHub. Saat diminta **Password**: tempel **Personal Access Token** (bukan password akun). Layar terlihat **kosong saat menempel — itu normal**; tekan Enter.
 
@@ -203,8 +203,11 @@ Buka alamat situs Anda, klik **Masuk** → **Admin darurat**, dan masuk dengan a
 | **Siswa** | Masuk (NISN + sandi) → **Catatan Saya** → **Setujui** atau **Ajukan Keberatan** (wajib beralasan) |
 | **Guru/BK** | Jika ada keberatan → ikon **Mediasi** → revisi konsekuensi atau catat **disepakati bersama** |
 | **Admin** | **Data Terhapus** → pulihkan data yang terhapus tidak sengaja |
+| **Guru/BK** | Untuk kasus yang perlu penanganan lebih dalam: **Rekam Siswa Bermasalah → Isi Form Rekam Baru** (formulir A–H: identitas, permasalahan, faktor penyebab, tindakan, tindak lanjut, evaluasi, tanda tangan). Pilih pasal yang dilanggar dan centang *Catat juga sebagai pelanggaran* bila siswa perlu menyetujui catatannya. Formulir dapat dicetak A4. |
 
-Catatan berstatus **Disepakati** hanya setelah siswa menyetujui (atau guru mencatat kesepakatan hasil mediasi tatap muka). Catatan yang sudah disepakati tidak dapat diubah — jika keliru, hapus lalu buat baru.
+Catatan berstatus **Disepakati** hanya setelah siswa menyetujui (atau guru mencatat kesepakatan hasil mediasi tatap muka). **Rekam Siswa Bermasalah bersifat rahasia:** siswa tidak dapat melihatnya, isinya tidak dikirim lewat WhatsApp/email dan tidak masuk log aktivitas. Guru BK dan admin melihat seluruh rekam di kelas yang ditangani; guru/wali kelas lain hanya melihat rekam yang mereka buat sendiri.
+
+Catatan yang sudah disepakati tidak dapat diubah — jika keliru, hapus lalu buat baru.
 
 ---
 
@@ -257,7 +260,7 @@ Tunggu 1–2 menit. Jika masih tampil versi lama, tekan **Ctrl+Shift+R**.
 
 | Gejala | Penyebab & solusi |
 |---|---|
-| Layar "Aplikasi belum dihubungkan" | `js/config.js` masih berisi tulisan contoh. Isi URL `/exec` (Bagian 4) lalu `git add . → commit → push`. |
+| Layar "Aplikasi belum dihubungkan" | Layar ini kini menyebutkan penyebab pastinya. Cek isi yang benar-benar online: buka `https://USERNAME.github.io/NAMA-REPO/js/config.js` di browser. Harus berisi `window.APP_CONFIG = { GAS_URL: 'https://script.google.com/…/exec' };`. Jika masih contoh → ulangi Bagian 4 lalu `git add .` → `git commit` → `git push`. Jika sudah benar → tunggu 1–2 menit lalu **Ctrl+Shift+R**. |
 | "Tidak dapat membuka aplikasi" / respons tidak dikenali | URL salah, atau Web App belum diatur **Siapa saja** (Bagian 2). Buka URL `/exec` langsung di browser — harus tampil JSON. |
 | "Database belum dibuat" | `setupAppEnvironment` belum dijalankan (Bagian 1.4). |
 | Situs 404 di GitHub Pages | `git init` dijalankan di folder yang salah. Lihat **Perbaikan** di bawah. |
