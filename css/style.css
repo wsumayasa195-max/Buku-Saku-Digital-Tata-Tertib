@@ -190,6 +190,19 @@ table.t .acts { white-space: nowrap; text-align: right; min-width: 112px; } .tbl
 .filebox { display: flex; align-items: center; gap: 14px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; flex-wrap: wrap; }
 .tt-act { display: flex; gap: 8px; flex-wrap: wrap; }
 
+/* ---------- rekam siswa bermasalah (form A–H) ---------- */
+.rk-page { max-width: 980px; margin: 0 auto; }
+.rk-title { text-align: center; margin: 8px 0 18px; border-bottom: 3px double var(--primary-d); padding-bottom: 12px; }
+.rk-title h1 { font-family: Georgia, "Times New Roman", serif; font-size: 30px; letter-spacing: .5px; color: #0f172a; line-height: 1.15; }
+.rk-title p { margin-top: 4px; font-weight: 700; color: var(--text); }
+.rk-sec { position: relative; background: #fff; border: 1.5px solid var(--primary-d); border-radius: 16px; margin: 26px 0 0; box-shadow: var(--sh1); }
+.rk-h { position: absolute; top: -15px; left: 18px; background: #DBE7FF; border: 1.5px solid var(--primary-d); color: #1E3A8A; font-weight: 800; letter-spacing: .03em; padding: 4px 18px; border-radius: 999px; font-size: 13px; }
+.rk-b { padding: 26px 20px 12px; }
+.checks { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.in.ro { background: var(--surface-2); color: var(--text-2); }
+.rk-bar { position: sticky; bottom: 0; z-index: 5; display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-top: 22px; padding: 14px 16px calc(14px + var(--safe-b)); background: rgba(255,255,255,.96); backdrop-filter: blur(6px); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--sh2); }
+@media (max-width: 767px) { .rk-title h1 { font-size: 23px; } .rk-bar .row.right { margin-left: 0; width: 100%; } .rk-bar .btn { flex: 1; } }
+
 /* ---------- modal & toast ---------- */
 .modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,.4); backdrop-filter: blur(4px); z-index: 80; display: flex; align-items: center; justify-content: center; padding: 16px; animation: fi .15s; }
 .modal { background: #fff; border-radius: 18px; box-shadow: var(--sh3); width: 100%; max-width: 560px; max-height: calc(100vh - 32px); display: flex; flex-direction: column; } .modal.lg { max-width: 760px; } .modal.sm { max-width: 440px; }
