@@ -3,7 +3,7 @@
 Untuk aplikasi yang **sudah terpasang dan berjalan**. Waktu: ±10 menit. Data yang ada **tidak berubah atau hilang**.
 
 ## Yang baru
-- Menu **Form Disiplin Siswa** — *GADIS (Gerakan Disiplin Siswa Simpatik)* (guru/BK dan admin; sebelumnya bernama "Rekam Siswa Bermasalah"): formulir digital A–H seperti formulir kertas — Identitas Siswa, Data Permasalahan, Faktor Penyebab, Tindakan yang Telah Dilakukan, Hasil Tindak Lanjut, Rencana Layanan Berikutnya, Evaluasi Perkembangan, Tanda Tangan.
+- Menu **Form Disiplin Siswa** — *GADIS (Gerakan Disiplin Siswa Sempatik)* (guru/BK dan admin; sebelumnya bernama "Rekam Siswa Bermasalah"): formulir digital A–H seperti formulir kertas — Identitas Siswa, Data Permasalahan, Faktor Penyebab, Tindakan yang Telah Dilakukan, Hasil Tindak Lanjut, Rencana Layanan Berikutnya, Evaluasi Perkembangan, Tanda Tangan.
 - Pilih siswa lalu **kelas, wali, dan nomor HP terisi otomatis**. Tempat/tanggal lahir, jenis kelamin, dan alamat yang Anda isi **tersimpan** untuk formulir berikutnya.
 - Dapat langsung dihubungkan ke **tata tertib**: pilih pasal yang dilanggar dan centang *Catat juga sebagai pelanggaran* — catatan pelanggaran (dengan persetujuan siswa) dibuat sekaligus.
 - **Cetak A4** meniru formulir kertas. Tersedia juga tombol **Isi Form Disiplin Siswa** dari detail catatan pelanggaran dan dari detail pasal.
