@@ -203,9 +203,9 @@ Buka alamat situs Anda, klik **Masuk** → **Admin darurat**, dan masuk dengan a
 | **Siswa** | Masuk (NISN + sandi) → **Catatan Saya** → **Setujui** atau **Ajukan Keberatan** (wajib beralasan) |
 | **Guru/BK** | Jika ada keberatan → ikon **Mediasi** → revisi konsekuensi atau catat **disepakati bersama** |
 | **Admin** | **Data Terhapus** → pulihkan data yang terhapus tidak sengaja |
-| **Guru/BK** | Untuk kasus yang perlu penanganan lebih dalam: **Rekam Siswa Bermasalah → Isi Form Rekam Baru** (formulir A–H: identitas, permasalahan, faktor penyebab, tindakan, tindak lanjut, evaluasi, tanda tangan). Pilih pasal yang dilanggar dan centang *Catat juga sebagai pelanggaran* bila siswa perlu menyetujui catatannya. Formulir dapat dicetak A4. |
+| **Guru/BK** | Untuk kasus yang perlu penanganan lebih dalam: **Form Disiplin Siswa → Isi Form Disiplin Baru** (formulir A–H: identitas, permasalahan, faktor penyebab, tindakan, tindak lanjut, evaluasi, tanda tangan). Pilih pasal yang dilanggar dan centang *Catat juga sebagai pelanggaran* bila siswa perlu menyetujui catatannya. Formulir dapat dicetak A4. |
 
-Catatan berstatus **Disepakati** hanya setelah siswa menyetujui (atau guru mencatat kesepakatan hasil mediasi tatap muka). **Rekam Siswa Bermasalah bersifat rahasia:** siswa tidak dapat melihatnya, isinya tidak dikirim lewat WhatsApp/email dan tidak masuk log aktivitas. Guru BK dan admin melihat seluruh rekam di kelas yang ditangani; guru/wali kelas lain hanya melihat rekam yang mereka buat sendiri.
+Catatan berstatus **Disepakati** hanya setelah siswa menyetujui (atau guru mencatat kesepakatan hasil mediasi tatap muka). **Form Disiplin Siswa bersifat rahasia:** siswa tidak dapat melihatnya, isinya tidak dikirim lewat WhatsApp/email dan tidak masuk log aktivitas. Guru BK dan admin melihat seluruh form di kelas yang ditangani; guru/wali kelas lain hanya melihat form yang mereka buat sendiri.
 
 Catatan yang sudah disepakati tidak dapat diubah — jika keliru, hapus lalu buat baru.
 
