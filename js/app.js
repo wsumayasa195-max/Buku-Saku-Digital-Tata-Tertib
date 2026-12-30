@@ -26,7 +26,12 @@
   const root = function () { return document.getElementById('root'); };
   const NAMA_PORTAL = { guest: 'Portal Umum', siswa: 'Portal Siswa', guru: 'Portal Guru & BK', admin: 'Portal Admin' };
   /** "Dra. Hj. Siti Aminah" → "Siti" (gelar tidak dianggap nama panggilan) */
-  function namaPanggil(n) { const t = String(n || '').replace(/^(?:(?:Prof|Dr|Dra|Drs|Ir|Hj|H|Bapak|Bpk|Ibu|Ustadz|Ustadzah)\.?\s+)+/i, '').trim(); return t.split(/\s+/)[0] || n || ''; }
+  function namaPanggil(n) {
+    const t = String(n || '').replace(/^(?:(?:Prof|Dr|Dra|Drs|Ir|Hj|H|Bapak|Bpk|Ibu|Ustadz|Ustadzah)\.?\s+)+/i, '').trim();
+    const k = t.split(/\s+/).filter(Boolean);
+    while (k.length > 1 && /^(?:I|Ni|Ida)$/i.test(k[0])) k.shift();        // awalan nama Bali bukan nama panggilan ("I Wayan" → "Wayan")
+    return k[0] || n || '';
+  }
   const NAMA_PERAN = { siswa: 'Siswa', guru: 'Guru/BK', admin: 'Admin' };
 
   /* ---------- layar khusus ---------- */

@@ -4,5 +4,5 @@
    Cara mendapatkannya: lihat PANDUAN-INSTALASI.md, Bagian 2.
    ============================================================ */
 window.APP_CONFIG = {
-  GAS_URL: 'https://script.google.com/macros/s/AKfycbxgOtw_-QIEWZn-scUz-gHkhUrKKmVFOseg8IorjP7jfwKAS91OZfdPoxqspBE_kKXS/exec'
+  GAS_URL: 'GANTI_DENGAN_URL_EXEC_ANDA'
 };
